@@ -1,0 +1,26 @@
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Database files
+*.db
+*.sqlite3
+verdictlens.db
+
+# Uploads and Outputs
+output/
+temp/
+*.pdf
+*.png
+*.jpg
+*.jpeg
